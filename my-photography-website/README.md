@@ -11,3 +11,6 @@ This is a website that showcases my favourite photos and includes my biography.
 2.Open index.html in your browser
 
 ## Live Site
+
+## License
+MIT
